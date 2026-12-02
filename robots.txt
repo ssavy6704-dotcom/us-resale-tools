@@ -1,0 +1,12 @@
+# US Resale Tools — https://us-resale-tools.pages.dev
+# Temporary Cloudflare Pages host: when the custom domain is connected, replace the host in the
+# Sitemap line below and in sitemap.xml, then redeploy.
+
+User-agent: *
+Allow: /
+
+# AdSense crawler must be able to read the pages it serves ads on.
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://us-resale-tools.pages.dev/sitemap.xml

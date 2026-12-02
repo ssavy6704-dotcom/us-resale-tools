@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  US Resale Tools sitemap.
+  Canonical host below is the temporary Cloudflare Pages address
+  https://us-resale-tools.pages.dev — when the custom domain is connected, replace that host
+  here, in robots.txt and in the canonical / og:url tags of the four HTML pages in one pass:
+    grep -rl 'us-resale-tools.pages.dev' . | xargs sed -i 's/us-resale-tools\.pages\.dev/tools.example.com/g'
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://us-resale-tools.pages.dev/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/about.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/privacy.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/terms.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

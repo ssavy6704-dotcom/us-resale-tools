@@ -20,6 +20,8 @@ connected, the site is served from `https://<project>.pages.dev` and later from 
 | `/terms.html` | Terms of Use |
 | `/about.html` | About &amp; Contact |
 | `/assets/site.css` | Shared styles for the three policy pages |
+| `/sitemap.xml` | Sitemap for the four pages (lastmod 2026-12-02) |
+| `/robots.txt` | Crawl rules and the sitemap pointer |
 
 ## Local preview
 
@@ -48,16 +50,18 @@ fee tables in the article, and the "as of" date in the header chips and the foot
 1. **Contact address.** The policy pages use `contact@example.com` as a placeholder. Replace it
    throughout `privacy.html`, `terms.html` and `about.html` with a mailbox on the site's own
    domain, and make sure that mailbox receives mail.
-2. **Canonical URL.** Open `index.html` and replace the commented-out canonical link in the
-   `<head>` with the live URL, then remove the comment markers.
+2. **Canonical URL.** The four pages already carry `rel="canonical"` and `og:url` pointing at
+   `https://us-resale-tools.pages.dev`. When the custom domain is connected, swap the host in
+   one pass (see `us-resale-tools-애드센스-체크리스트.md` for the command).
 3. **Operator details.** The About page describes the operator only as an independent publisher.
    Add the business or trading details that your jurisdiction and the ad network require.
 4. **Consent message.** Advertising cookies for visitors in the EEA, the UK and Switzerland should
    be gated behind Google's consent message, which is what the privacy policy says happens.
 5. **Ads.** The three advertisement slots are labelled placeholders. Replace each one with the ad
    unit once the site is approved, and keep the "Advertisement" label.
-6. **`ads.txt`** at the root, plus a `sitemap.xml` and a Search Console entry, once the domain is
-   live.
+6. **`ads.txt`** at the root once AdSense issues the publisher ID. `sitemap.xml` and `robots.txt`
+   are already in the folder root and point at each other, so a Search Console property can be
+   verified and the sitemap submitted as soon as the domain is live.
 
 ## Disclaimer
 
