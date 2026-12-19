@@ -16,12 +16,20 @@ connected, the site is served from `https://<project>.pages.dev` and later from 
 | Path | Page |
 |---|---|
 | `/` | `index.html` — the resale profit calculator and fee guides |
-| `/privacy.html` | Privacy Policy |
-| `/terms.html` | Terms of Use |
-| `/about.html` | About &amp; Contact |
-| `/assets/site.css` | Shared styles for the three policy pages |
-| `/sitemap.xml` | Sitemap for the four pages (lastmod 2026-12-02) |
+| `/ebay-fee-profit-guide` | eBay Fee &amp; Profit Guide (2026) |
+| `/stockx-payout-guide` | StockX Seller Payout Guide (2026) |
+| `/poshmark-fee-guide` | Poshmark 20% Fee Break-Even Guide (2026) |
+| `/privacy` | Privacy Policy |
+| `/terms` | Terms of Use |
+| `/about` | About &amp; Contact |
+| `/assets/site.css` | Shared styles for the guides and policy pages |
+| `/sitemap.xml` | Sitemap for the seven pages (lastmod 2026-12-02) |
 | `/robots.txt` | Crawl rules and the sitemap pointer |
+
+Cloudflare Pages serves **clean URLs**: a request for `*.html` is 308-redirected to the
+extensionless path (`/about.html` → `/about`). The files in this folder keep their `.html` names,
+but the canonical tags, `og:url`, `sitemap.xml` and every internal link point at the clean URLs
+that return 200.
 
 ## Local preview
 
@@ -50,9 +58,9 @@ fee tables in the article, and the "as of" date in the header chips and the foot
 1. **Contact address.** The policy pages use `contact@example.com` as a placeholder. Replace it
    throughout `privacy.html`, `terms.html` and `about.html` with a mailbox on the site's own
    domain, and make sure that mailbox receives mail.
-2. **Canonical URL.** The four pages already carry `rel="canonical"` and `og:url` pointing at
-   `https://us-resale-tools.pages.dev`. When the custom domain is connected, swap the host in
-   one pass (see `us-resale-tools-애드센스-체크리스트.md` for the command).
+2. **Canonical URL.** All seven pages already carry `rel="canonical"` and `og:url` pointing at
+   `https://us-resale-tools.pages.dev` (clean URLs). When the custom domain is connected, swap
+   the host in one pass (see `us-resale-tools-애드센스-체크리스트.md` for the command).
 3. **Operator details.** The About page describes the operator only as an independent publisher.
    Add the business or trading details that your jurisdiction and the ad network require.
 4. **Consent message.** Advertising cookies for visitors in the EEA, the UK and Switzerland should

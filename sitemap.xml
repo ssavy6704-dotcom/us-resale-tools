@@ -3,8 +3,9 @@
   US Resale Tools sitemap.
   Canonical host below is the temporary Cloudflare Pages address
   https://us-resale-tools.pages.dev — when the custom domain is connected, replace that host
-  here, in robots.txt and in the canonical / og:url tags of the four HTML pages in one pass:
+  here, in robots.txt and in the canonical / og:url tags of every HTML page in one pass:
     grep -rl 'us-resale-tools.pages.dev' . | xargs sed -i 's/us-resale-tools\.pages\.dev/tools.example.com/g'
+  URLs are the clean (pretty) forms Cloudflare Pages serves; *.html requests 308-redirect to them.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -14,21 +15,39 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://us-resale-tools.pages.dev/about.html</loc>
+    <loc>https://us-resale-tools.pages.dev/about</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://us-resale-tools.pages.dev/privacy.html</loc>
+    <loc>https://us-resale-tools.pages.dev/privacy</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://us-resale-tools.pages.dev/terms.html</loc>
+    <loc>https://us-resale-tools.pages.dev/terms</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/ebay-fee-profit-guide</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/stockx-payout-guide</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://us-resale-tools.pages.dev/poshmark-fee-guide</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
